@@ -1,0 +1,6 @@
+{
+  "name": "LocalConnect",
+  "description": "Hyper-local service finder platform for small towns and rural areas. Connects residents with verified local service providers like electricians, plumbers, and more.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
